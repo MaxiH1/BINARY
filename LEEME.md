@@ -8,4 +8,4 @@ Este proyecto es un sitio estático. El archivo index.html es la web institucion
 
 La landing presenta la oferta fundadora, pero los botones de PayPal y Mercado Pago están desactivados. Antes de vender, reemplazalos en academy/index.html por los enlaces oficiales de pago, informá el importe final en pesos para Argentina y definí la renovación y cancelación. Verificá también cómo se habilita el acceso en ClassesUp después del pago.
 
-El enlace de WhatsApp está configurado con el número confirmado +54 3842 45-1427. Revisá los datos de la oferta y disponibilidad de certificados y aplicaciones móviles antes de publicar. Para compartir en redes con imagen, agregá las etiquetas canonical, og:url y og:image con las URL definitivas del dominio.
+El enlace de WhatsApp está configurado con el número confirmado +54 9 381 2151427. Revisá los datos de la oferta y disponibilidad de certificados y aplicaciones móviles antes de publicar. Para compartir en redes con imagen, agregá las etiquetas canonical, og:url y og:image con las URL definitivas del dominio.
